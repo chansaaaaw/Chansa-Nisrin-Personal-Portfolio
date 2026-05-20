@@ -1,0 +1,17 @@
+{
+  "name": "web-kntl",
+  "version": "1.0.0",
+  "main": "skip.js",
+  "scripts": {
+    "test": "jest --testEnvironment jsdom"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "fast-check": "^3.22.0",
+    "jest": "^29.7.0",
+    "jest-environment-jsdom": "^29.7.0"
+  }
+}

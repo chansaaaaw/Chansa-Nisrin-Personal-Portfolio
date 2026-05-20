@@ -1,0 +1,515 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chansa Nisrin — Personal Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700;900&family=Crimson+Text:ital,wght@0,400;0,600;1,400;1,600&family=IM+Fell+English:ital@0;1&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<a href="#home" id="back-to-top">[ ↑ RETURN ]</a>
+
+<!-- ============================================================
+     SECTION 1 — HOME
+     ============================================================ -->
+<section id="home" class="vignette scanlines">
+
+  <!-- EDIT: Replace with your background video -->
+  <video class="home-video-bg" autoplay muted loop playsinline>
+    <source src="cover.mp4" type="video/mp4">
+  </video>
+  
+  <div class="home-content">
+
+    <!-- EDIT: Your name and nickname -->
+    <h1 class="home-title glitch" id="main-title">CHANSA 
+      NISRIN</h1>
+
+    <!-- EDIT: Your 2-3 sentence bio -->
+    <p class="home-bio">
+      Web Developer & Graphic Designer | Vocational High School Student.
+    </p>
+
+    <!-- Silent Hill Vertical Menu -->
+    <nav class="sh-menu" id="sh-menu" role="navigation" aria-label="Main navigation">
+      <a class="sh-menu-item" href="#about" data-index="0">
+        <span class="sh-menu-cursor"></span>ABOUT ME
+      </a>
+      <a class="sh-menu-item" href="#skills" data-index="1">
+        <span class="sh-menu-cursor"></span>SKILLS
+      </a>
+      <a class="sh-menu-item" href="#portfolio" data-index="2">
+        <span class="sh-menu-cursor"></span>PORTFOLIO
+      </a>
+      <a class="sh-menu-item" href="#cv" data-index="3">
+        <span class="sh-menu-cursor"></span>CURRICULUM VITAE
+      </a>
+    </nav>
+  </div>
+
+  <!-- Loading bar -->
+  <div class="loading-bar-wrap">
+    <div class="loading-label">LOADING... </div>
+    <div class="loading-track">
+      <div class="loading-fill" id="loading-fill"></div>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     SECTION 2 — ABOUT ME
+     ============================================================ -->
+<section id="about">
+  <div class="fog-container">
+    <div class="fog-layer"></div>
+    <div class="fog-layer"></div>
+  </div>
+
+  <div class="section-header reveal" style="position:absolute; top:0; left:0; right:0; z-index:5; padding-top:60px;">
+    <p class="section-label">// ABILITY DATA</p>
+    <h1 class="section-title glitch">ABOUT ME</h1>
+    <div class="section-divider"></div>
+  </div>
+
+  <!-- Visual Novel Dialogue Bar -->
+  <div class="vn-dialogue">
+    <div class="vn-speaker" id="vn-speaker">??????</div>
+    <div class="vn-body">
+      <p class="vn-text" id="vn-text"></p>
+      <button class="vn-next" id="vn-next" aria-label="Next">&#9661;</button>
+    </div>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     SECTION 3 — SKILLS
+     ============================================================ -->
+<section id="skills">
+  <div class="fog-container">
+    <div class="fog-layer"></div>
+    <div class="fog-layer"></div>
+  </div>
+
+    <div class="section-header reveal">
+      <p class="section-label">// ABILITY DATA</p>
+      <h1 class="section-title glitch">SKILLS</h1>
+      <div class="section-divider"></div>
+    </div>
+
+    <h3 class="skill-category-title">HARD SKILLS</h3>
+    <div class="skills-grid">
+      
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">HTML</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 85%;"></div>
+          </div>
+          <div class="skill-percent">85%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">CSS</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 85%;"></div>
+          </div>
+          <div class="skill-percent">85%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">JAVASCRIPT</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 40%;"></div>
+          </div>
+          <div class="skill-percent">40%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">CISCO PACKET TRACER</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 35%;"></div>
+          </div>
+          <div class="skill-percent">35%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">NETWORKING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 35%;"></div>
+          </div>
+          <div class="skill-percent">35%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">UI/UX</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 85%;"></div>
+          </div>
+          <div class="skill-percent">85%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">DESIGN GRAFIS</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 90%;"></div>
+          </div>
+          <div class="skill-percent">90%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">CANVA</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 90%;"></div>
+          </div>
+          <div class="skill-percent">90%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">ENGLISH SPEAKING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 95%;"></div>
+          </div>
+          <div class="skill-percent">95%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">MANDARIN SPEAKING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 40%;"></div>
+          </div>
+          <div class="skill-percent">40%</div>
+        </div>
+      </div>
+
+
+    </div>
+
+    <h3 class="skill-category-title">SOFT SKILLS</h3>
+    <div class="skills-grid">
+      
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">PUBLIC SPEAKING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 92%;"></div>
+          </div>
+          <div class="skill-percent">92%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">TEAMWORK & COLLABORATION</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 90%;"></div>
+          </div>
+          <div class="skill-percent">90%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">TIME MANAGEMENT</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 88%;"></div>
+          </div>
+          <div class="skill-percent">88%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">PROBLEM SOLVING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 90%;"></div>
+          </div>
+          <div class="skill-percent">90%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">CREATIVE THINKING</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 91%;"></div>
+          </div>
+          <div class="skill-percent">91%</div>
+        </div>
+      </div>
+
+      <div class="skill-entry">
+        <div class="skill-top">
+          <span class="skill-name">RESPONSIBILITY</span>
+        </div>
+        <div class="skill-bar-wrap">
+          <div class="skill-bar-track">
+            <div class="skill-bar-fill" style="width: 90%;"></div>
+          </div>
+          <div class="skill-percent">90%</div>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+<!-- ============================================================
+     SECTION 4 — PORTFOLIO
+     ============================================================ -->
+<section id="portfolio">
+  <div class="fog-container">
+    <div class="fog-layer"></div>
+    <div class="fog-layer"></div>
+  </div>
+
+  <div class="section-header reveal">
+    <div class="section-label">// ITEM COLLECTION</div>
+    <h2 class="section-title glitch">PORTFOLIO</h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="carousel-wrapper reveal">
+    <div class="carousel-track" id="carousel-track">
+      <!-- Generated by JS -->
+    </div>
+
+    <div class="carousel-nav">
+      <div class="carousel-arrow" id="prev-arrow">◀ PREV</div>
+      <div class="carousel-dots" id="carousel-dots"></div>
+      <div class="carousel-arrow" id="next-arrow">NEXT ▶</div>
+    </div>
+
+    <div class="carousel-info" id="carousel-info">
+      <!-- Updated by JS -->
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECTION 5 — CURRICULUM VITAE
+     ============================================================ -->
+<section id="cv">
+  <div class="fog-container">
+    <div class="fog-layer"></div>
+    <div class="fog-layer"></div>
+  </div>
+
+  <div class="section-header reveal">
+    <div class="section-label">// CASE FILE — RESTRICTED</div>
+    <h2 class="section-title glitch">CURRICULUM VITAE</h2>
+    <div class="section-divider"></div>
+  </div>
+
+  <div class="cv-document reveal" id="cv-document">
+
+    <!-- CV HEADER -->
+    <div class="cv-header-block">
+      <!-- EDIT: Replace with your photo -->
+      <img class="cv-photo" src="image/chansa n.jpg"
+           alt="CV Photo"
+           onerror="this.style.background='#2a1a1a'">
+      <div class="cv-header-text">
+        <!-- EDIT: Your full name -->
+        <h1>CHANSA NISRIN</h1>
+        <div class="cv-contact-row">
+          <!-- EDIT: Your contact details -->
+          <div class="cv-contact-item"><span class="ci-icon">✉</span> chanssanisrin@gmail.com</div>
+          <div class="cv-contact-item"><span class="ci-icon">☎</span> 0838xxxxx187</div>
+          <div class="cv-contact-item"><span class="ci-icon">◈</span> Kota Semarang, Jawa Tengah</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PERSONAL DATA -->
+    <div class="cv-section">
+      <div class="cv-section-title">PERSONAL DATA</div>
+      <div class="cv-grid-2">
+        <!-- EDIT: Your personal data -->
+        <div class="cv-data-item">
+          <div class="cv-data-label">Date of Birth</div>
+          <div class="cv-data-value">14 September 2008</div>
+        </div>
+        <div class="cv-data-item">
+          <div class="cv-data-label">Nationality</div>
+          <div class="cv-data-value">Indonesia</div>
+        </div>
+        <div class="cv-data-item">
+          <div class="cv-data-label">Address</div>
+          <div class="cv-data-value">Jl. KH ABDUL ROSYID-BUGEN, Kota Semarang</div>
+        </div>
+        <div class="cv-data-item">
+          <div class="cv-data-label">Status</div>
+          <div class="cv-data-value">Pelajar</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EDUCATION -->
+    <div class="cv-section">
+      <div class="cv-section-title">EDUCATION</div>
+      <div class="cv-timeline">
+        <!-- EDIT: Your education -->
+        <div class="cv-entry">
+          <div class="cv-entry-year">2024-2028</div>
+          <div class="cv-entry-title">SMKN 7 Semarang</div>
+          <div class="cv-entry-desc">Sistem Informasi Jaringan dan Aplikasi (SIJA)</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2021 — 2024</div>
+          <div class="cv-entry-title">SMPN 15 Semarang</div>
+          <div class="cv-entry-desc">Kota Semarang</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2015 — 2021</div>
+          <div class="cv-entry-title">SDN Pandean Lamper 01 </div>
+          <div class="cv-entry-desc">Kota Semarang</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2013 — 2015</div>
+          <div class="cv-entry-title">TK Nuriyah</div>
+          <div class="cv-entry-desc">Kota Semarang</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- EXPERIENCE -->
+    <div class="cv-section">
+      <div class="cv-section-title">EXPERIENCE &amp; ACTIVITIES</div>
+      <div class="cv-timeline">
+        <div class="cv-entry">
+          <div class="cv-entry-year">2023</div>
+          <div class="cv-entry-title">JUMBARA Kota Semarang</div>
+          <div class="cv-entry-desc">Mengikuti kegiatan Jumpa Bakti Gembira PMR tingkat kota sebagai perwakilan sekolah dalam bidang kepemimpinan, kepalangmerahan, dan kerja sama tim.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2022</div>
+          <div class="cv-entry-title">LOMBA Pertolongan Pertama</div>
+          <div class="cv-entry-desc">Berpartisipasi dalam lomba pertolongan pertama dengan fokus pada keterampilan pertolongan pertama, kerja tim, dan ketepatan tindakan medis dasar.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2024</div>
+          <div class="cv-entry-title">Siswa Berprestasi SMPN 15 Semarang</div>
+          <div class="cv-entry-desc">Terpilih sebagai siswa berprestasi atas pencapaian akademik dan keaktifan organisasi.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2024</div>
+          <div class="cv-entry-title">DUTA PMI Kota Semarang 2024</div>
+          <div class="cv-entry-desc">Finalis Duta PMI Kota Semarang dengan fokus pada kepemimpinan dan kemanusiaan.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2024</div>
+          <div class="cv-entry-title">RCYC Singapore 2024</div>
+          <div class="cv-entry-desc">Menjadi 1 dari 15 perwakilan Indonesia mengikuti program internasional Singapore Red Cross Youth Challenge 2024.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2021 — 2024</div>
+          <div class="cv-entry-title">ORGANISASI — PMR SMPN 15 Semarang</div>
+          <div class="cv-entry-desc">Aktif dalam kegiatan sosial dan kepalangmerahan sebagai anggota hingga koordinator.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2021 — 2023</div>
+          <div class="cv-entry-title">ORGANISASI — DEWAN GALANG SMPN 15 Semarang</div>
+          <div class="cv-entry-desc">Aktif dalam organisasi kepemimpinan dan kegiatan sekolah.</div>
+        </div>
+        <div class="cv-entry">
+          <div class="cv-entry-year">2024 — 2025</div>
+          <div class="cv-entry-title">ORGANISASI — FORPIS Kota Semarang</div>
+          <div class="cv-entry-desc">(Koordinator) Aktif dalam Forum Remaja Palang Merah Indonesia Kota Semarang sebagai bagian dari pengembangan relasi, kepemimpinan, dan kegiatan kemanusiaan.</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SKILLS SUMMARY -->
+    <div class="cv-section">
+      <div class="cv-section-title">SKILLS SUMMARY</div>
+      <div class="cv-mini-skills" id="cv-mini-skills">
+        <!-- Generated by JS -->
+      </div>
+    </div>
+
+    <!-- QUOTES -->
+    <div class="cv-section">
+      <div class="cv-section-title">PERSONAL QUOTE</div>
+      <div class="cv-quote-block">
+        <div class="cv-quote-mark">"</div>
+        <!-- EDIT: Your personal quote -->
+        <div class="cv-quote-text">
+          "Young, Smart, Rich, and Pretty"
+        </div>
+        <div class="cv-quote-mark" style="transform:rotate(180deg)">"</div>
+        <!-- EDIT: Quote author -->
+        <div class="cv-quote-author">— Jang Wonyoung IVE</div>
+      </div>
+    </div>
+
+  </div><!-- /cv-document -->
+
+  <div class="print-btn-wrap reveal">
+    <button class="print-btn" onclick="window.print()">[ PRINT CV ]</button>
+  </div>
+
+</section>
+
+<!-- ============================================================
+     JAVASCRIPT
+     ============================================================ -->
+<script src="skip.js"></script>
+</body>
+</html>
+
